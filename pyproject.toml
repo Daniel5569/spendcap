@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "spendcap"
+version = "0.1.0"
+description = "A hard USD budget cap for LLM agent loops. Stdlib only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Daniel Ciafro" }]
+dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/spendcap"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
